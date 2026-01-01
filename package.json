@@ -1,0 +1,25 @@
+{
+  "name": "paymenttracker",
+  "version": "1.0.0",
+  "description": "payment tracking MERN application",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/exyzte/payment-tracking-API.git"
+  },
+  "author": "David Cicery",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/exyzte/payment-tracking-API/issues"
+  },
+  "homepage": "https://github.com/exyzte/payment-tracking-API#readme",
+  "dependencies": {
+    "body-parser": "^2.2.1",
+    "cors": "^2.8.5",
+    "express": "^5.2.1",
+    "mongoose": "^8.0.3"
+  }
+}
